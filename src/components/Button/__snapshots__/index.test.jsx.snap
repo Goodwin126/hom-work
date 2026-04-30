@@ -1,6 +1,6 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`<Button /> Snapshot tests should render successfully and match snapshot 1`] = `
+exports[`<Button /> > Snapshot tests > should render successfully and match snapshot 1`] = `
 <div>
   <button
     type="button"

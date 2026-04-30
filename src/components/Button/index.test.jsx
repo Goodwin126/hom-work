@@ -27,7 +27,7 @@ describe("<Button />", () => {
 
   describe("Callbacks tests", () => {
     it("should call `onClick` prop", () => {
-      const cb = jest.fn();
+      const cb = vi.fn();
 
       render(
         <Button onClick={cb} dataTestId={dataTestId}>

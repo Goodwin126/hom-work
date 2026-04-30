@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { render, cleanup } from "@testing-library/react";
-import { configureStore, setupListeners } from "@reduxjs/toolkit";
+import { configureStore } from "@reduxjs/toolkit";
+import { setupListeners } from "@reduxjs/toolkit/query";
 import { Provider } from "react-redux";
 import { ThemeContext, themes } from "./contexts/theme";
 
@@ -65,7 +66,7 @@ export const setupApiStore = (api, extraReducers, withoutListeners) => {
       cleanupListeners();
     }
 
-    refObj.store.dispatch(api.unil.resetApiState());
+    refObj.store.dispatch(api.util.resetApiState());
   });
   return refObj;
 };
